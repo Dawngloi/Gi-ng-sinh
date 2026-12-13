@@ -1,2 +1,0 @@
-# Gi-ng-sinh
-Chúc?
